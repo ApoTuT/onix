@@ -1,0 +1,18 @@
+{
+    "files.associations": {
+        "type.h": "c",
+        "string.h": "c",
+        "bitset": "c",
+        "algorithm": "c",
+        "format": "c",
+        "debug.h": "c",
+        "interrupt.h": "c",
+        "printk.h": "c",
+        "global.h": "c",
+        "stdlib.h": "c",
+        "assert.h": "c",
+        "stdio.h": "c",
+        "stdarg.h": "c",
+        "io.h": "c"
+    }
+}
